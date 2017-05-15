@@ -9,7 +9,7 @@ Feel free to ask away, we don't bite!
 - [**Installation & Setup**](https://github.com/appu1232/Discord-Selfbot/wiki/Installation-&-Setup)
 - [**All commands**](https://github.com/appu1232/Discord-Selfbot/wiki/All-Commands)
 - [**Creating Custom Commands/Reactions**](https://github.com/appu1232/Discord-Selfbot/wiki/Creating-Custom-Commands-Reactions)
-- **Keyword Notifier Info and Setup**
+- [**Keyword Notifier Info and Setup**](https://github.com/appu1232/Discord-Selfbot/wiki/Keyword-Notifier---User-Following-Info-and-Setup)
 - **Google API Setup for the Google Image Search Command**
 - **FAQ and Commonly Seen Errors**
 - **Other Things to Note**
