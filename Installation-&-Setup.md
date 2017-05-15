@@ -56,4 +56,4 @@ This is the ``optional_config.json`` file in the ``settings`` folder. These are 
 - ``mal_username`` and ``mal_password`` - MyAnimeList username and password which is required in order to do a MAL search. This is required in order to use the MAL API to grab anime/manga information and is not used for anything else. A normal MAL account will suffice.
 
 ## Updating the bot when a new version comes out
-- The respective scripts will ask you when you start the bot if you want to update and will apply the updates for you. Alternatively, you can use the `[p]stats` command on discord to check if you are behind and update with the `[p]update` command.
+- The respective scripts will ask you when you start the bot if you want to update and will apply the updates for you. Alternatively, you can use the `>stats` command on discord to check if you are behind and update with the `>update` command.
