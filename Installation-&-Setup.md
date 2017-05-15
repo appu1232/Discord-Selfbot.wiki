@@ -37,5 +37,23 @@
 - When it shows "logged in as" you are good to go. [Screenshot.](https://i.imgur.com/qpSFuaM.png)
 - **Optional:** Set the bot to run when you start up your computer so you don't have to remember to run it. [Instructions for Windows.](https://www.computerhope.com/issues/ch000322.htm)
 
+----
+
+## Optional Setup
+
+This is the ``optional_config.json`` file in the ``settings`` folder. These are additional parts that are not required to get the bot running but do provide some nice features.
+
+```json
+{
+    "google_api_key" : "",
+    "custom_search_engine" : "",
+    "mal_username" : "",
+    "mal_password" : ""
+}
+```
+
+- ``google_api_key`` and ``custom_search_engine`` need to be obtained from Google. See the [Google API](#google-api) section below for instructions. This allows for image search with the ``>i`` command as well as smarter ``>mal`` search.
+- ``mal_username`` and ``mal_password`` - MyAnimeList username and password which is required in order to do a MAL search. This is required in order to use the MAL API to grab anime/manga information and is not used for anything else. A normal MAL account will suffice.
+
 ## Updating the bot when a new version comes out
 - The respective scripts will ask you when you start the bot if you want to update and will apply the updates for you. Alternatively, you can use the `[p]stats` command on discord to check if you are behind and update with the `[p]update` command.
