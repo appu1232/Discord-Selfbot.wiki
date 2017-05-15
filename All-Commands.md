@@ -27,7 +27,7 @@
 - ``>remove <command>`` or ``>remove <command> <response_name>`` - Remove a custom command.
 - Invoke the custom command with ``.command`` or ``.command response_name`` for that specific response if multiple were given.
 
-**See the [Custom Commands](#custom-commands) section for more info on how to invoke commands and set up multiple responses to the same command.**
+**See the [Custom Commands](https://github.com/appu1232/Discord-Selfbot/wiki/Creating-Custom-Commands) section for more info on how to invoke commands and set up multiple responses to the same command.**
 
 ## Google web and image search commands
 
@@ -39,7 +39,7 @@
 
 ![img](http://i.imgur.com/neisYXe.png)
 
-**You will need a Google API key and custom search engine id in order to use the ``>i`` command. Follow the steps in the [Google API] section to grab those.
+**You will need a Google API key and custom search engine id in order to use the ``>i`` command. Follow the steps in the [Google API](https://github.com/appu1232/Discord-Selfbot/wiki/Google-API-Setup-for-Image-Search-Command) section to grab those.
 
 ## Imagedump saver
 
@@ -130,7 +130,7 @@ A MAL search result:
 - ``>log`` - See what, where, and how you are logging/tracking. See the [Keyword Notifier](https://github.com/appu1232/Discord-Selfbot/wiki/Keyword-Notifier---User-Following-Info-and-Setup) section below for more commands used for keyword logging. A logged message:
 
 ![img](http://i.imgur.com/4I8B2IW.png)
-- ``>log history <n>`` or ``>log history save <n>`` - Output/save the last ``<n>`` number of messages from the chat you just used the command in, including deleted messages. See [Save Chat Messages](#save-chat-messages) section for more details.
+- ``>log history <n>`` - Output/save the last ``<n>`` number of messages from the chat you just used the command in, including deleted messages.
 
 ## Python Interpreter
 
