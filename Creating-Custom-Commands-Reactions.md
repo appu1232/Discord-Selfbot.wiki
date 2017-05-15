@@ -1,4 +1,3 @@
-# Custom Commands:
 **Few examples:**
 
 ![custom](https://cloud.githubusercontent.com/assets/14967932/24776178/bb6bb5f0-1aed-11e7-94e4-567b993b4ba6.gif)
