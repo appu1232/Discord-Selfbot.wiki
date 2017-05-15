@@ -127,7 +127,7 @@ A MAL search result:
 
 ## Keyword logging and chat history commands
 
-- ``>log`` - See what, where, and how you are logging/tracking. See the [Keyword Notifier](#keyword-notifier) section below for more commands used for keyword logging. A logged message:
+- ``>log`` - See what, where, and how you are logging/tracking. See the [Keyword Notifier](https://github.com/appu1232/Discord-Selfbot/wiki/Keyword-Notifier---User-Following-Info-and-Setup) section below for more commands used for keyword logging. A logged message:
 
 ![img](http://i.imgur.com/4I8B2IW.png)
 - ``>log history <n>`` or ``>log history save <n>`` - Output/save the last ``<n>`` number of messages from the chat you just used the command in, including deleted messages. See [Save Chat Messages](#save-chat-messages) section for more details.
