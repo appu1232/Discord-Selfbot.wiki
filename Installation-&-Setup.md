@@ -52,7 +52,7 @@ This is the ``optional_config.json`` file in the ``settings`` folder. These are 
 }
 ```
 
-- ``google_api_key`` and ``custom_search_engine`` need to be obtained from Google. See the [Google API](#google-api) section below for instructions. This allows for image search with the ``>i`` command as well as smarter ``>mal`` search.
+- ``google_api_key`` and ``custom_search_engine`` need to be obtained from Google. See the [Google API](https://github.com/appu1232/Discord-Selfbot/wiki/Google-API-Setup-for-Image-Search-Command) section for instructions. This allows for image search with the ``>i`` command as well as smarter ``>mal`` search.
 - ``mal_username`` and ``mal_password`` - MyAnimeList username and password which is required in order to do a MAL search. This is required in order to use the MAL API to grab anime/manga information and is not used for anything else. A normal MAL account will suffice.
 
 ## Updating the bot when a new version comes out
