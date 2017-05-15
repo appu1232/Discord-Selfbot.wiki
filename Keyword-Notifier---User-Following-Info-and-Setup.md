@@ -1,5 +1,5 @@
-- [Keyword Notifier](keyword-notifier)
-- [User Following](user-following)
+- [Keyword Notifier](#keyword-notifier)
+- [User Following](#user-following)
 
 # Keyword Notifier
 
@@ -9,9 +9,9 @@ The Keyword notifier can be used to log and get notified when someone says a key
 
 As you can see, it shows the context, the keyword it matched, time message was sent, server, channel, and the names of the users in the context.
 
-1. [Setting up the notifier](setting-up-the-notifier)
-2. [Proxy bot if you want direct message notifications](proxy-bot-if-you-want-direct-message-notifications)
-3. [Optional shorthand commands](shorthand-commands)
+1. [Setting up the notifier](#setting-up-the-notifier)
+2. [Proxy bot if you want direct message notifications](#proxy-bot-if-you-want-direct-message-notifications)
+3. [Optional shorthand commands](#shorthand-commands)
 
 ## Setting up the notifier
 
