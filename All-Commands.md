@@ -3,7 +3,7 @@
 ## General bot commands
 
 - ``>about`` - link to this github project and some more info.
-- ``>help`` - list of all commands and what they do (not as detailed as this secion)
+- ``>help`` - list of all commands and what they do (not as detailed as this section)
 - ``>restart`` - restart the bot. If there is an update available it will prompt you if you want to update as well.
 - ``>quit`` - quits the bot.
 - ``>update`` - updates the bot to the latest version.
