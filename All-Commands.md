@@ -39,7 +39,7 @@
 
 ![img](http://i.imgur.com/neisYXe.png)
 
-**You will need a Google API key and custom search engine id in order to use the ``>i`` command. Follow the steps in the [Google API](https://github.com/appu1232/Discord-Selfbot/wiki/Google-API-Setup-for-Image-Search-Command) section to grab those.
+**You will need a Google API key and custom search engine id in order to use the ``>i`` command. Follow the steps in the [Google API](https://github.com/appu1232/Discord-Selfbot/wiki/Google-API-Setup-for-Image-Search-Command) section to grab those.**
 
 ## Imagedump saver
 
