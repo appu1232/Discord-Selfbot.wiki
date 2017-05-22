@@ -59,7 +59,7 @@ More options:
   + ``ratio=Width:Height`` - only download items with these ratios. Ex: ``ratio=16:9``
   + ``type=<type_of_item>`` - only download these types of files. Ex: ``type=png`` or ``type=gif, webm`` All options: jpg, png, gif (includes gifv), webm.
   + ``channel=<id>`` - download from a different channel (can be from a different server). Useful if you can't send messages in that channel. [Enable developer mode,](http://i.imgur.com/KMDS8cb.png) right click on the channel name, and hit ``copy id`` to get the id. Ex: ``channel=299293492645986307``
-  + ``user=<id>`` - download only items posted by this user. Right click on the user to get their id. Ex: user=124910128582361092
+  + ``user=<id>`` - download only items posted by this user. Right click on the user to get their id. Ex: ``user=124910128582361092``
   
 Example: I want a new wallpaper. I download 100 items with type .png that fit on my 16:9 monitor with at least 720p quality:
 
