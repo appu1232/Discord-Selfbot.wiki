@@ -1,4 +1,4 @@
-**Note:** I am listing these commands assuming that your cmd_prefix is set to `>` If you changed it then use your prefix instead to use the commands.
+**Note:** I am listing these commands assuming that your cmd_prefix is set to `>` If you changed it then use your prefix instead.
 
 ## General bot commands
 
