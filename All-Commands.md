@@ -11,13 +11,13 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Description:* `List of all commands and what they do (not as detailed as this section)`  
 *Usage:* `help` or `help <command>`
 
-### `restart`
-*Description:* `Restart the bot. If there is an update available it will prompt you if you want to update as well.`  
-*Usage:* `restart`
-
 ### `quit`
 *Description:* `Quits the bot.`  
 *Usage:* `quit`
+
+### `restart`
+*Description:* `Restart the bot. If there is an update available it will prompt you if you want to update as well.`  
+*Usage:* `restart`
 
 ### `update`
 *Description:* `Updates the bot to the latest version.`  
