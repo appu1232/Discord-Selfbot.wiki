@@ -4,8 +4,7 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 
 ## General bot commands
 ### `about`
-*Description:* `link to this github project and some more info.`
-
+*Description:* `link to this github project and some more info.`  
 *Usage:* `about`
 
 ### `help`
