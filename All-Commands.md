@@ -29,6 +29,31 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 
 ![img](https://i.imgur.com/YTzl1d1.png)
 
+## Fun stuff
+### `8ball`
+*Description:* `Let the 8ball show you your future.`  
+*Usage:* `8ball <text>`
+
+## `ascii`
+*Description:* `Send text as ascii art.`  
+*Usage:* `ascii <text>`
+
+## `ascii font`
+*Description:* `Set the font for the ascii art. List of all available fonts: http://www.figlet.org/examples.html`  
+*Usage:* `ascii font <font>`
+
+### `react`
+*Description:* `React to the above message with the given text. If the message id is given, it will react to that message instead. Note: <text> must not have any spaces.`  
+*Usage:* `react <text>` or `react <text> <id>`
+
+### `regional`
+*Description:* `Send each letter in this message as regional indicator emojis.`  
+*Usage:* `regional <text>`
+
+### `space`
+*Description:* `Put a space between each letter in the message. Optionally, specify how many spaces to put between each letter.`  
+*Usage:* `space <text>` or `space <n> <text>` to put `<n>` spaces between each letter.
+
 ## Setting/cycling game and avatar
 ### `game`
 *Description:* `Set your game. If multiple are given, it will cycle through them.` **The game won't show for yourself but other people can see it.** `The bot sets the game status on startup as well if you set it up once.`  
@@ -46,9 +71,7 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Description:* `Sets your avatar by cycling through the images you have under the avatars folder (.jpg, .jpeg, and .png only). It will prompt you with your desired interval and whether to change randomly or in order. `
 - On first use, this command will require your discord password. This is just a limitation of the API. In no way is your password being distributed. It is just stored locally and called on internally to change your avatar. Just make sure you input the password in a private channel so no one sees it. 
 
-*Usage:*
-`avatar`
-
+*Usage:* `avatar`
 
 ## Custom Commands
 ### `customcmds`
@@ -172,26 +195,14 @@ Example:
 *Description:* `Lists all the custom emojis for the current server.`  
 *Usage:* `server emojis`
 
-## Misc
-### `ping`
-*Description:* `Responds with ``pong`` and also gives the response time.`  
-*Usage:* `ping`
-
-### `poll`
-*Description:* `Create a strawpoll.`  
-*Usage:* `poll <title> = <Option 1> | <Option 2> | ...`
-
-### `spoiler`
-*Description:* `Encrypt the spoiler and provides a link to decode it using ROT13. Basically spoiler tagging a message.`  
-*Usage:* `spoiler <title> | <some spoiler>`
+## Utility
+### `afk`
+*Description:* `Set your default status when you are not online Discord but the bot is still on. All options: idle, dnd, offline. Default is idle.`  
+*Usage:* `afk <status>`
 
 ### `calc`
 *Description:* `Simple calculator.`  
 *Usage:* `calc <eval>` Ex: `calc 44 * (45-15)`
-
-### `8ball`
-*Description:* `Let the 8ball show you your future.`  
-*Usage:* `8ball <text>`
 
 ### `choose`
 *Description:* `Randomly chooses one of the given options.`  
@@ -200,18 +211,6 @@ Example:
 ### `d`
 *Description:* `Remove the last message or last n messages you sent (along with this one). Or, use it to countdown with a little animation before deleting the message. Very stupid, very unnecessary, and it abuses the rate-limit...but it's pretty funny to see people's reactions. :P`  
 *Usage:* `d` deletes the last message, `d <n>` deletes the last n messages, `d !<n>` deletes the last message with a countdown animation.
-
-### `info`
-*Description:*  See various discord info about yourself or a specified user.  
-*Usage:* `info` or `info <user>`
-
-Example:
-
-![img](http://i.imgur.com/n4mSRyD.png)
-
-### `info avi`
-*Description:*  See a bigger version avatar of yourself or a specified user.  
-*Usage:* `info avi` or `info avi <user>`
 
 ### `embed`
 *Description:* `Make an embed out of the message. You can customize all attributes of the embed.`  
@@ -225,10 +224,6 @@ Pro tip: Save custom embeds by adding the entire command as a custom command. Ex
 *Description:* `Gets the image url for the specified emoji.`  
 *Usage:* `emoji <emoji>`
 
-### `quote`
-*Description:* `Quotes a message sent in the server (if it wasn't too long ago) with the given words and quotes that. Also works with message id. Deleted messages can be quoted.`  
-*Usage:* `quote <words>` or `quote <message_id>`
-
 ### `l2g`
 *Description:* `Gives a https://googleitfor.me link with the specified tags for when you want to be a smartass.`  
 *Usage:* `l2g <tags>`
@@ -237,25 +232,71 @@ Pro tip: Save custom embeds by adding the entire command as a custom command. Ex
 *Description:* `Posts the given text or file to Gist.`  
 *Usage:* `gist <text>` or `gist file <path_to_file>`
 
-### `regional`
-*Description:* `Send each letter in this message as regional indicator emojis.`  
-*Usage:* `regional <text>`
+### `info`
+*Description:*  See various discord info about yourself or a specified user.  
+*Usage:* `info` or `info <user>`
 
-### `space`
-*Description:* `Put a space between each letter in the message. Optionally, specify how many spaces to put between each letter.`  
-*Usage:* `space <text>` or `space <n> <text>` to put `<n>` spaces between each letter.
+Example:
 
-### `react`
-*Description:* `React to the above message with the given text. If the message id is given, it will react to that message instead. Note: <text> must not have any spaces. `  
-*Usage:* `react <text>` or `react <text> <id>`
+![img](http://i.imgur.com/n4mSRyD.png)
+
+### `info avi`
+*Description:*  See a bigger version avatar of yourself or a specified user.  
+*Usage:* `info avi` or `info avi <user>`
+
+### `ping`
+*Description:* `Responds with ``pong`` and also gives the response time.`  
+*Usage:* `ping`
+
+### `poll`
+*Description:* `Create a strawpoll.`  
+*Usage:* `poll <title> = <Option 1> | <Option 2> | ...`
+
+### `quote`
+*Description:* `Quotes a message sent in the server (if it wasn't too long ago) with the given words and quotes that. Also works with message id. Deleted messages can be quoted.`  
+*Usage:* `quote <words>` or `quote <message_id>`
+
+### `sauce`
+*Description:* `Get the source of the specified image/gif/whatever. Very detailed and powerful source finder thanks to sauce.nao. It even tells you the timestamp for images from shows or links to original source + author for fanart and such.`  
+*Usage:* `sauce <link>`
+
+### `spoiler`
+*Description:* `Encrypt the spoiler and provides a link to decode it using ROT13. Basically spoiler tagging a message.`  
+*Usage:* `spoiler <title> | <some spoiler>`
 
 ### `uni`
 *Description:* `Convert the emoji to unicode emoji if possible.`  
 *Usage:* `uni <emoji>`
 
-### `afk`
-*Description:* `Set your default status when you are not online Discord but the bot is still on. All options: idle, dnd, offline. Default is idle.`  
-*Usage:* `afk <status>`
+## Mod commands
+
+### `ban`
+*Description:* `Ban a user if you have the permission to do so. You can tag them or use their user id.`  
+*Usage:* `ban <user>`
+
+### `kick`
+*Description:* `Kick a user if you have the permission to do so. You can tag them or use their user id.`  
+*Usage:* `kick <user>`
+
+### `mute`
+*Description:* `Mute a user if you have the permission to do so. You can tag them or use their user id.`  
+*Usage:* `mute <user>`
+
+### `mute channel`
+*Description:* `Mute a user in the current channel if you have the permission to do so. You can tag them or use their user id.`  
+*Usage:* `mute channel <user>`
+
+### `unmute`
+*Description:* `Unmutes a user if you have the permission to do so. You can tag them or use their user id.`  
+*Usage:* `unmute <user>`
+
+### `unmute channel`
+*Description:* `Unmutes a user in the current channel if you have the permission to do so. You can tag them or use their user id.`  
+*Usage:* `unmute channel <user>`
+
+### `purge`
+*Description:* `Purges the last x messages.`  
+*Usage:* `purge <n>` or `purge <n> <text>` where it checks <n> messages and only deletes messages that contain <text>.
 
 ## Keyword logging and chat history commands
 
