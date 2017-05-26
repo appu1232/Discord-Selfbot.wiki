@@ -31,14 +31,14 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 
 ## Setting/cycling game and avatar
 ### `game`
-*Description:* `Set your game. If multiple are given, it will cycle through them.` **The game won't show for yourself but other people can see it.** `The bot sets the game status on startup as well if you set it up once.  
+*Description:* `Set your game. If multiple are given, it will cycle through them.` **The game won't show for yourself but other people can see it.** `The bot sets the game status on startup as well if you set it up once.`  
 *Usage:*
 - `game`- `turn off game status`
 - `game <text>` - `set game as <text>`
 - `game <text1> | <text2> | <text3> | ...` - `set multiple games to cycle through`
 
 ### `stream`
-*Description:* `Set your stream. Same as game command except for slight variation in usage.  
+*Description:* `Set your stream. Same as game command except for slight variation in usage.`  
 *Usage:*
   - `stream` or `stream <text>=<url_to_stream>` or `stream <text>=<url_to_stream> | <text2>=<url_to_stream> | <text3>=<url_to_stream> | ...`
 
