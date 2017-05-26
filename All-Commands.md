@@ -42,7 +42,7 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Usage:*
   - `stream` or `stream <text>=<url_to_stream>` or `stream <text>=<url_to_stream> | <text2>=<url_to_stream> | <text3>=<url_to_stream> | ...`
 
-### `>avatar`
+### `avatar`
 *Description:* `Sets your avatar by cycling through the images you have under the avatars folder (.jpg, .jpeg, and .png only). It will prompt you with your desired interval and whether to change randomly or in order. `
 - On first use, this command will require your discord password. This is just a limitation of the API. In no way is your password being distributed. It is just stored locally and called on internally to change your avatar. Just make sure you input the password in a private channel so no one sees it. 
 
