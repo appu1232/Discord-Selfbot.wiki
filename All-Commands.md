@@ -34,11 +34,11 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Description:* `Let the 8ball show you your future.`  
 *Usage:* `8ball <text>`
 
-## `ascii`
+### `ascii`
 *Description:* `Send text as ascii art.`  
 *Usage:* `ascii <text>`
 
-## `ascii font`
+### `ascii font`
 *Description:* `Set the font for the ascii art. List of all available fonts: http://www.figlet.org/examples.html`  
 *Usage:* `ascii font <font>`
 
@@ -296,7 +296,7 @@ Example:
 
 ### `purge`
 *Description:* `Purges the last x messages.`  
-*Usage:* `purge <n>` or `purge <n> <text>` where it checks <n> messages and only deletes messages that contain <text>.
+*Usage:* `purge <n>` or `purge <n> <text>` where it checks <n> messages and only deletes messages that contain `<text>`.
 
 ## Keyword logging and chat history commands
 
