@@ -4,35 +4,36 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 
 ## General bot commands
 ### `about`
-*Description:* `link to this github project and some more info.`  
+*Description:* `Link to this github project and some more info.`  
 *Usage:* `about`
 
 ### `help`
-*Description:* `list of all commands and what they do (not as detailed as this section)`  
+*Description:* `List of all commands and what they do (not as detailed as this section)`  
 *Usage:* `help` or `help <command>`
 
-### `restart` - restart the bot. If there is an update available it will prompt you if you want to update as well.
-*Description:* `list of all commands and what they do (not as detailed as this section)`  
-*Usage:* `help` or `help <command>`
+### `restart`
+*Description:* `Restart the bot. If there is an update available it will prompt you if you want to update as well.`  
+*Usage:* `restart`
 
-### `quit` - quits the bot.
-*Description:* `list of all commands and what they do (not as detailed as this section)`  
-*Usage:* `help` or `help <command>`
+### `quit`
+*Description:* `Quits the bot.`  
+*Usage:* `quit`
 
-### `update` - updates the bot to the latest version.
-*Description:* `list of all commands and what they do (not as detailed as this section)`  
-*Usage:* `help` or `help <command>`
+### `update`
+*Description:* `Updates the bot to the latest version.`  
+*Usage:* `update`
 
-### `stats` - Bot stats and some user info. Includes information such as uptime, messages sent and received across servers (since the bot started) and some other info. What it looks like:
-*Description:* `list of all commands and what they do (not as detailed as this section)`  
-*Usage:* `help` or `help <command>`
+### `stats`
+*Description:* `Bot stats and some user info. Includes information such as uptime, messages sent and received across servers (since the bot started) and some other info.`  
+*Usage:* `stats`
 
 ![img](https://i.imgur.com/YTzl1d1.png)
 
 ## Setting/cycling game and avatar
 ### `game`
-*Description:* `list of all commands and what they do (not as detailed as this section)`  
+*Description:* `Set your game. If multiple are given, it will cycle through them. **The game won't show for yourself but other people can see it.** The bot sets the game status on startup as well if you set it up once. Do ``>game`` with nothing else to turn off your game.`  
 *Usage:* `help` or `help <command>`
+
 `>game <text>` or ``>game <text1> | <text2> | <text3> | ...`` - Set your game. If multiple are given, it will cycle through them. **The game won't show for yourself but other people can see it.** The bot sets the game status on startup as well if you set it up once. Do ``>game`` with nothing else to turn off your game.
   + ``>stream <text>=<url_to_stream>`` - Set stream.
 ### `>avatar`
