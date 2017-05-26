@@ -8,7 +8,7 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Usage:* `about`
 
 ### `help`
-*Description:* `list of all commands and what they do (not as detailed as this section)`
+*Description:* `list of all commands and what they do (not as detailed as this section)`  
 *Usage:* `help` or `help <command>`
 
 ### `>restart` - restart the bot. If there is an update available it will prompt you if you want to update as well.
