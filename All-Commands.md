@@ -12,12 +12,20 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Usage:* `help` or `help <command>`
 
 ### `>restart` - restart the bot. If there is an update available it will prompt you if you want to update as well.
+*Description:* `list of all commands and what they do (not as detailed as this section)`  
+*Usage:* `help` or `help <command>`
 
 ### `>quit` - quits the bot.
+*Description:* `list of all commands and what they do (not as detailed as this section)`  
+*Usage:* `help` or `help <command>`
 
 ### `>update` - updates the bot to the latest version.
+*Description:* `list of all commands and what they do (not as detailed as this section)`  
+*Usage:* `help` or `help <command>`
 
 ### `>stats` - Bot stats and some user info. Includes information such as uptime, messages sent and received across servers (since the bot started) and some other info. What it looks like:
+*Description:* `list of all commands and what they do (not as detailed as this section)`  
+*Usage:* `help` or `help <command>`
 
 ![img](https://i.imgur.com/YTzl1d1.png)
 
