@@ -3,21 +3,21 @@
 Run any command by typing whatever cmd_prefix you have set followed by the command. Ex: `>about`
 
 ## General bot commands
-###`about`
+### `about`
 *Description:* `link to this github project and some more info.`
 *Usage:* `about`
 
-###`help`
+### `help`
 *Description:* `list of all commands and what they do (not as detailed as this section)`
 *Usage:* `help` or `help <command>`
 
-###`>restart` - restart the bot. If there is an update available it will prompt you if you want to update as well.
+### `>restart` - restart the bot. If there is an update available it will prompt you if you want to update as well.
 
-###`>quit` - quits the bot.
+### `>quit` - quits the bot.
 
-###`>update` - updates the bot to the latest version.
+### `>update` - updates the bot to the latest version.
 
-###`>stats` - Bot stats and some user info. Includes information such as uptime, messages sent and received across servers (since the bot started) and some other info. What it looks like:
+### `>stats` - Bot stats and some user info. Includes information such as uptime, messages sent and received across servers (since the bot started) and some other info. What it looks like:
 
 ![img](https://i.imgur.com/YTzl1d1.png)
 
