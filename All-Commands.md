@@ -53,7 +53,7 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 ## Custom Commands
 ### `customcmds`
 *Description:* `List all custom commands. The long version is more detailed (shows all the replies for each cmd as well).`
-*Usage* `customcmds` or `customcmds long`
+*Usage:* `customcmds` or `customcmds long`
 
 A sample custom command that outputs a picture:
 
@@ -61,11 +61,11 @@ A sample custom command that outputs a picture:
 
 ### `add`
 *Description:* `Add a custom command`  
-*Usage* `add <command> <response>` or `add <command> <response_name> <response>`
+*Usage:* `add <command> <response>` or `add <command> <response_name> <response>`
 
 ### `remove`
 *Description:* `Remove a custom command`  
-*Usage* `remove <command>` or `remove <command> <response_name>`
+*Usage:* `remove <command>` or `remove <command> <response_name>`
 
 Invoke the custom command with `.command` or `.command response_name` (if `.` is your customcmd_prefix) for that specific response if multiple were given.
 
@@ -73,8 +73,8 @@ Invoke the custom command with `.command` or `.command response_name` (if `.` is
 
 ## Google web and image search commands
 ### `g`
-*Description* `Google search. Depending on the type of result, certain google cards can be parsed.`  
-*Usage* `g <tags>`
+*Description:* `Google search. Depending on the type of result, certain google cards can be parsed.`  
+*Usage:* `g <tags>`
 
 Examples:
 
@@ -82,8 +82,8 @@ Examples:
 ![img](http://i.imgur.com/6isT5T0.png)
 
 ### `i`
-*Description* `Google image search.`
-*Usage* `i <tags>` or `i <n> <tags>` to get the nth result
+*Description:* `Google image search.`  
+*Usage:* `i <tags>` or `i <n> <tags>` to get the nth result
 ``>i <tags>`` - Google image search. ``>i <n> <tags>`` gives the nth result.
 
 An image search result:
@@ -94,10 +94,10 @@ An image search result:
 
 ## Imagedump saver
 ### `imagedump`
-*Description* `This command goes through a certain number of messages in a channel and downloads all the images/gifs/webms it finds (attachments and urls). It detects and ignores duplicate images. Also has many flags that can be specified which gives more options as to what images to download and where to look.`  
-*Simple usage* `imagedump <n>` to check the last `<n>` messages in this chat and downloads all the images/gifs/webms found.
+*Description:* `This command goes through a certain number of messages in a channel and downloads all the images/gifs/webms it finds (attachments and urls). It detects and ignores duplicate images. Also has many flags that can be specified which gives more options as to what images to download and where to look.`  
+*Simple usage:* `imagedump <n>` to check the last `<n>` messages in this chat and downloads all the images/gifs/webms found.
 
-*More options* `imagedump <n> | items=<m> | before=YYYY-MM-DD | after=YYYY-MM-DD | dim=WidthxHeight | ratio=Width:Height | type=<type_of_item> | channel=<id> | user=<id>` - add any one or more of these to the command to furthur specify your requirements to find items.
+*More options:* `imagedump <n> | items=<m> | before=YYYY-MM-DD | after=YYYY-MM-DD | dim=WidthxHeight | ratio=Width:Height | type=<type_of_item> | channel=<id> | user=<id>` - add any one or more of these to the command to furthur specify your requirements to find items.
   + ``items=<m>`` - when checking the last ``<n>`` messages, only download ``<m>`` items max.
   + ``before=YYYY-MM-DD`` - check ``<n>`` messages before this date. Ex: ``before=2017-02-16``
   + ``after=YYYY-MM-DD`` - check ``<n>`` messages after this date.
@@ -115,36 +115,36 @@ Example: I want a new wallpaper. I download 100 items with type .png that fit on
 Other imagedump options:
 
 ### `imagedump dir`
-*Description* `If you want to change where the images/gifs are automatically saved to.`  
-*Usage* `imagedump dir <path_to_directory>`
+*Description:* `If you want to change where the images/gifs are automatically saved to.`  
+*Usage:* `imagedump dir <path_to_directory>`
 
 ### `imagedump s`
-*Description* `Downloads silently without sending a "Downloading..." message or a "Done" message at the end. Useful if you don't want to clog up the channel.`  
-*Usage* `>imagedump s <n>`
+*Description:* `Downloads silently without sending a "Downloading..." message or a "Done" message at the end. Useful if you don't want to clog up the channel.`  
+*Usage:* `>imagedump s <n>`
 
 ### `imagedump pause`
-*Description* `Pause any imagedumps occurring right now.`  
-*Usage* `imagedump pause`
+*Description:* `Pause any imagedumps occurring right now.`  
+*Usage:* `imagedump pause`
 
 ### `imagedump resume`
-*Description* `Resume any paused imagedumps. Imagedumps can be resumed even after the bot is turned off and on.`  
-*Usage* `imagedump resume`
+*Description:* `Resume any paused imagedumps. Imagedumps can be resumed even after the bot is turned off and on.`  
+*Usage:* `imagedump resume`
 
 ### `imagedump stop`
-*Description* `Stop any imagedump downloads occurring right now.`  
-*Usage* `imagedump stop`
+*Description:* `Stop any imagedump downloads occurring right now.`  
+*Usage:* `imagedump stop`
 
 Note: Large number of messages specified for ``<n>`` (> 100,000) will take a decent amount of time to just fetch, let alone download. The console may be stuck at fetching for a while and may say "Unclosed client session" but it's fine, it will just take some time.
 
 ## MyAnimeList commands
 
 ### `mal anime`
-*Description* `Searches MyAnimeList for specified anime entry.`  
-*Usage* `mal anime <tags>` or `mal anime [link] <tags>` to only get a link to the anime rather than a full info embed.
+*Description:* `Searches MyAnimeList for specified anime entry.`  
+*Usage:* `mal anime <tags>` or `mal anime [link] <tags>` to only get a link to the anime rather than a full info embed.
 
 ### `mal manga`
-*Description* `Searches MyAnimeList for specified manga or light novel entry.`  
-*Usage* `mal manga <tags>` or `mal manga [link] <tags>` to only get a link to the manga/LN rather than a full info embed.
+*Description:* `Searches MyAnimeList for specified manga or light novel entry.`  
+*Usage:* `mal manga <tags>` or `mal manga [link] <tags>` to only get a link to the manga/LN rather than a full info embed.
 
 A MAL search result:
 
@@ -153,167 +153,166 @@ A MAL search result:
 ## Server commands
 
 ### `server`
-*Description* `Get various information about the server.`  
-*Usage* `server` or `server <name of server>`
+*Description:* `Get various information about the server.`  
+*Usage:* `server` or `server <name of server>`
 
 Example:
 
 ![img](http://i.imgur.com/gPF7K73.png)
 
 ### `server role`
-*Description* `Get info about said role.`  
-*Usage* `server role <name of role>`
+*Description:* `Get info about said role.`  
+*Usage:* `server role <name of role>`
 
 ### `server avi`
-*Description* `Gets the server image.`  
-*Usage* `server avi` or `>server avi <name of server>`
+*Description:* `Gets the server image.`  
+*Usage:* `server avi` or `>server avi <name of server>`
 
 ### `server emojis`
-*Description* `Lists all the custom emojis for the current server.`  
-*Usage* `server emojis`
+*Description:* `Lists all the custom emojis for the current server.`  
+*Usage:* `server emojis`
 
 ## Misc
 ### `ping`
-*Description* `Responds with ``pong`` and also gives the response time.`  
-*Usage* `ping`
+*Description:* `Responds with ``pong`` and also gives the response time.`  
+*Usage:* `ping`
 
 ### `poll`
-*Description* `Create a strawpoll.`  
-*Usage* `poll <title> = <Option 1> | <Option 2> | ...`
+*Description:* `Create a strawpoll.`  
+*Usage:* `poll <title> = <Option 1> | <Option 2> | ...`
 
 ### `spoiler`
-*Description* `Encrypt the spoiler and provides a link to decode it using ROT13. Basically spoiler tagging a message.`  
-*Usage* `spoiler <title> | <some spoiler>`
+*Description:* `Encrypt the spoiler and provides a link to decode it using ROT13. Basically spoiler tagging a message.`  
+*Usage:* `spoiler <title> | <some spoiler>`
 
 ### `calc`
-*Description* `Simple calculator.`  
-*Usage* `calc <eval>` Ex: `calc 44 * (45-15)`
+*Description:* `Simple calculator.`  
+*Usage:* `calc <eval>` Ex: `calc 44 * (45-15)`
 
 ### `8ball`
-*Description* `Let the 8ball show you your future.`  
-*Usage* `8ball <text>`
+*Description:* `Let the 8ball show you your future.`  
+*Usage:* `8ball <text>`
 
 ### `choose`
-*Description* `Randomly chooses one of the given options.`  
-*Usage* `choose <Option 1> | <Option 2> | ...`
+*Description:* `Randomly chooses one of the given options.`  
+*Usage:* `choose <Option 1> | <Option 2> | ...`
 
 ### `d`
-*Description* `Remove the last message or last n messages you sent (along with this one). Or, use it to countdown with a little animation before deleting the message. Very stupid, very unnecessary, and it abuses the rate-limit...but it's pretty funny to see people's reactions. :P`  
-*Usage* `d` deletes the last message, `d <n>` deletes the last n messages, `d !<n>` deletes the last message with a countdown animation.
+*Description:* `Remove the last message or last n messages you sent (along with this one). Or, use it to countdown with a little animation before deleting the message. Very stupid, very unnecessary, and it abuses the rate-limit...but it's pretty funny to see people's reactions. :P`  
+*Usage:* `d` deletes the last message, `d <n>` deletes the last n messages, `d !<n>` deletes the last message with a countdown animation.
 
 ### `info`
-*Description*  See various discord info about yourself or a specified user.  
-*Usage* `info` or `info <user>`
+*Description:*  See various discord info about yourself or a specified user.  
+*Usage:* `info` or `info <user>`
 
 Example:
 
 ![img](http://i.imgur.com/n4mSRyD.png)
 
 ### `info avi`
-*Description*  See a bigger version avatar of yourself or a specified user.  
-*Usage* `info avi` or `info avi <user>`
+*Description:*  See a bigger version avatar of yourself or a specified user.  
+*Usage:* `info avi` or `info avi <user>`
 
 ### `embed`
-*Description* `Make an embed out of the message. You can customize all attributes of the embed.`  
-*Usage* `embed` to see how to use the embed fields, `embed <fields>` to create an embed.
+*Description:* `Make an embed out of the message. You can customize all attributes of the embed.`  
+*Usage:* `embed` to see how to use the embed fields, `embed <fields>` to create an embed.
 
 ![img](https://i.imgur.com/0VBktGI.png)
 
 Pro tip: Save custom embeds by adding the entire command as a custom command. Ex: `>add "customembed" ">embed title=hello world | description=this is a test | color=3AB35E"`
 
 ### `emoji`
-*Description* `Gets the image url for the specified emoji.`  
-*Usage* `emoji <emoji>`
+*Description:* `Gets the image url for the specified emoji.`  
+*Usage:* `emoji <emoji>`
 
 ### `quote`
-*Description* `Quotes a message sent in the server (if it wasn't too long ago) with the given words and quotes that. Also works with message id. Deleted messages can be quoted.`  
-*Usage* `quote <words>` or `quote <message_id>`
+*Description:* `Quotes a message sent in the server (if it wasn't too long ago) with the given words and quotes that. Also works with message id. Deleted messages can be quoted.`  
+*Usage:* `quote <words>` or `quote <message_id>`
 
 ### `l2g`
-*Description* `Gives a https://googleitfor.me link with the specified tags for when you want to be a smartass.`  
-*Usage* `l2g <tags>`
+*Description:* `Gives a https://googleitfor.me link with the specified tags for when you want to be a smartass.`  
+*Usage:* `l2g <tags>`
 
 ### `gist`
-*Description* `Posts the given text or file to Gist.`  
-*Usage* `gist <text>` or `gist file <path_to_file>`
+*Description:* `Posts the given text or file to Gist.`  
+*Usage:* `gist <text>` or `gist file <path_to_file>`
 
 ### `regional`
-*Description* `Send each letter in this message as regional indicator emojis.`  
-*Usage* `regional <text>`
+*Description:* `Send each letter in this message as regional indicator emojis.`  
+*Usage:* `regional <text>`
 
 ### `space`
-*Description* `Put a space between each letter in the message. Optionally, specify how many spaces to put between each letter.`  
-*Usage* `space <text>` or `space <n> <text>` to put `<n>` spaces between each letter.
+*Description:* `Put a space between each letter in the message. Optionally, specify how many spaces to put between each letter.`  
+*Usage:* `space <text>` or `space <n> <text>` to put `<n>` spaces between each letter.
 
 ### `react`
-*Description* `React to the above message with the given text. If the message id is given, it will react to that message instead. Note: <text> must not have any spaces. `  
-*Usage* `react <text>` or `react <text> <id>`
-- ``>react <text>`` or ``>react <text> <id>`` - react to the above message with the given text. If the message id is given, it will react to that message instead.
+*Description:* `React to the above message with the given text. If the message id is given, it will react to that message instead. Note: <text> must not have any spaces. `  
+*Usage:* `react <text>` or `react <text> <id>`
 
 ### `uni`
-*Description* `Convert the emoji to unicode emoji if possible.`  
-*Usage* `uni <emoji>`
+*Description:* `Convert the emoji to unicode emoji if possible.`  
+*Usage:* `uni <emoji>`
 
 ### `afk`
-*Description* `Set your default status when you are not online Discord but the bot is still on. All options: idle, dnd, offline. Default is idle.`  
-*Usage* `afk <status>`
+*Description:* `Set your default status when you are not online Discord but the bot is still on. All options: idle, dnd, offline. Default is idle.`  
+*Usage:* `afk <status>`
 
 ## Keyword logging and chat history commands
 
 ### `log`
-*Description* `See what, where, and how you are logging/tracking.` See the [Keyword Notifier](https://github.com/appu1232/Discord-Selfbot/wiki/Keyword-Notifier---User-Following-Info-and-Setup) section below for more commands used for keyword logging.  
-*Usage* `log`
+*Description:* `See what, where, and how you are logging/tracking.` See the [Keyword Notifier](https://github.com/appu1232/Discord-Selfbot/wiki/Keyword-Notifier---User-Following-Info-and-Setup) section below for more commands used for keyword logging.  
+*Usage:* `log`
 
 A logged message:
 
 ![img](http://i.imgur.com/4I8B2IW.png)
 
 ### `log history`
-*Description* `Output the last <n> number of messages from the chat you just used the command in, including deleted messages.`  
-*Usage* `log history <n>`
+*Description:* `Output the last <n> number of messages from the chat you just used the command in, including deleted messages.`  
+*Usage:* `log history <n>`
 
 ## Python Interpreter
 ### `py`
-*Description*  `Python interpreter. Similiar to RoboDanny's ?debug command. Does both exec and eval statements.`  
-*Usage* `py <code>`
+*Description:*  `Python interpreter. Similiar to RoboDanny's ?debug command. Does both exec and eval statements.`  
+*Usage:* `py <code>`
 
 ### `py save`
-*Description* `Saves the last py <code> snipet you ran.`  
-*Usage* `py save <filename>`
+*Description:* `Saves the last py <code> snipet you ran.`  
+*Usage:* `py save <filename>`
 - ``>py save <filename>`` ``>py run <filename>`` ``>py list`` ``>py view <filename>`` ``>py delete <filename>`` - Save/run/delete/view the contents of scripts. ``>py save <filename>`` saves the last ``>py <code>`` you did into a file. 
 
 ### `py run`
-*Description* `Run a saved snippet of code you saved with py save.`  
-*Usage* `py run <filename>`
+*Description:* `Run a saved snippet of code you saved with py save.`  
+*Usage:* `py run <filename>`
 
 ### `py delete`
-*Description* `Delete a saved snippet of code you saved with py save.`  
-*Usage* `py delete <filename>`
+*Description:* `Delete a saved snippet of code you saved with py save.`  
+*Usage:* `py delete <filename>`
 
 ### `py view`
-*Description* `View a saved snippet of code you saved with py save.`  
-*Usage* `py view <filename>`
+*Description:* `View a saved snippet of code you saved with py save.`  
+*Usage:* `py view <filename>`
 
 ### `py list`
-*Description* `List all snippet of code you saved with py save.`  
-*Usage* `py list` or `py list <page_number>`
+*Description:* `List all snippet of code you saved with py save.`  
+*Usage:* `py list` or `py list <page_number>`
 
 ### `repl`
-*Description* `An embeded shell form of ?debug. Based entirely off of eye-sigil's repl shell. Kind of unnecessarily huge and fancy but hey, it looks nice.`
-*Usage* `repl` to start a repl shell, `repl jump` to bring the shell to the latest message, `repl clear` to clear the shell  
+*Description:* `An embeded shell form of ?debug. Based entirely off of eye-sigil's repl shell. Kind of unnecessarily huge and fancy but hey, it looks nice.`
+*Usage:* `repl` to start a repl shell, `repl jump` to bring the shell to the latest message, `repl clear` to clear the shell  
 Enter code into the reply by typing code within one pair of \` like this: \`print('test')\`  
 \`quit\` to quit the shell
 
 ![img](https://i.imgur.com/jg2dmAq.png)
 
 ### `load`
-*Description* `Load a cog`  
-*Usage* `load <cog>` Ex: `load cogs.misc`
+*Description:* `Load a cog`  
+*Usage:* `load <cog>` Ex: `load cogs.misc`
 
 ### `unload`
-*Description* `Unload a cog`  
-*Usage* `unload <cog>` Ex: `unload cogs.misc`
+*Description:* `Unload a cog`  
+*Usage:* `unload <cog>` Ex: `unload cogs.misc`
 
 ### `reload`
-*Description* `Reload all cogs`  
-*Usage* `reload`
+*Description:* `Reload all cogs`  
+*Usage:* `reload`
