@@ -1,8 +1,9 @@
 ## Required software to run the bot
 
-- Python 3.5.2 or higher (if you are on a Mac, don't get 3.6, it may not work). [Download.](https://www.python.org/downloads/release/python-352/) (scroll to the bottom)
+- [Python 3.5.2 or higher](https://www.python.org/downloads/release/python-352/) (scroll to the bottom).
   + When installing, [**make sure to select "Add to PATH"**](https://i.imgur.com/KXgMcOK.png) on Windows.
-- Git. [Download.](https://git-scm.com/downloads)
+  + **Mac users:** Avoid Python 3.6 if possible, it may not work.
+- [Git.](https://git-scm.com/downloads)
   + When installing, [**make sure this is selected**](https://imgur.com/ZXEpGtH) on Windows.
 
 ## Grab your token from Discord
