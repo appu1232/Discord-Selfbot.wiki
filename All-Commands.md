@@ -224,9 +224,6 @@ Pro tip: Save custom embeds by adding the entire command as a custom command. Ex
 *Description:* `Gets the image url for the specified emoji (checks across all your servers, not just the current one).`  
 *Usage:* `emoji <emoji>` or `emoji s` to get the id and server where the emoji is from.
 
-### `emoji s`
-*Description:* `Gets the image url for the specified emoji along with the id and server 
-
 ### `l2g`
 *Description:* `Gives a https://googleitfor.me link with the specified tags for when you want to be a smartass.`  
 *Usage:* `l2g <tags>`
