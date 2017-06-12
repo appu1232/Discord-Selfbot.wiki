@@ -306,6 +306,10 @@ Example:
 *Description:* `Purges the last x messages.`  
 *Usage:* `purge <n>` or `purge <n> <text>` where it checks <n> messages and only deletes messages that contain `<text>`.
 
+### `softban`
+*Description:* `Softban a user. You can tag them or use their user id.`  
+*Usage:* `softban <user>`
+
 ## Keyword logging and chat history commands
 
 ### `log`
