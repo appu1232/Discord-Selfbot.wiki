@@ -42,6 +42,10 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Description:* `Set the font for the ascii art. List of all available fonts: http://www.figlet.org/examples.html`  
 *Usage:* `ascii font <font>`
 
+### `dice`
+*Description:* `Roll dice. Optionally, input the # of dice and the # of sides for the dice.`  
+*Usage:* `dice` or `dice <n> <m>` where `<n>` is the # of dice and `<m>` is the # of sides.
+
 ### `react`
 *Description:* `React to the above message with the given text. If the message id is given, it will react to that message instead. Note: <text> must not have any spaces.`  
 *Usage:* `react <text>` or `react <text> <id>`
@@ -233,7 +237,7 @@ Pro tip: Save custom embeds by adding the entire command as a custom command. Ex
 *Usage:* `gist <text>` or `gist file <path_to_file>`
 
 ### `info`
-*Description:*  See various discord info about yourself or a specified user.  
+*Description:*  `See various discord info about yourself or a specified user.`  
 *Usage:* `info` or `info <user>`
 
 Example:
@@ -241,8 +245,12 @@ Example:
 ![img](http://i.imgur.com/n4mSRyD.png)
 
 ### `info avi`
-*Description:*  See a bigger version avatar of yourself or a specified user.  
+*Description:*  `See a bigger version avatar of yourself or a specified user.`  
 *Usage:* `info avi` or `info avi <user>`
+
+### `nick`
+*Description:*  `Change your nickname on a server. Leave empty to remove nick.`  
+*Usage:* `nick <text>` or just `nick` to remove nickname.
 
 ### `ping`
 *Description:* `Responds with ``pong`` and also gives the response time.`  
