@@ -311,11 +311,11 @@ Example:
 *Usage:* `kick <user>`
 
 ### `lockdown`
-*Description:* `Lock channel. Prevents anyone from sending messages in the channel.`  
+*Description:* `Lock channel. Prevents anyone from sending messages in the channel. You must setup the moderation.json properly first. WIP.`  
 *Usage:* `lockdown`
 
 ### `unlock`
-*Description:* `Unlock a locked channel.`  
+*Description:* `Unlock a locked channel. You must setup the moderation.json properly first. WIP`  
 *Usage:* `unlock`
 
 ### `mute`
