@@ -58,6 +58,10 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Description:* `Put a space between each letter in the message. Optionally, specify how many spaces to put between each letter.`  
 *Usage:* `space <text>` or `space <n> <text>` to put `<n>` spaces between each letter.
 
+### `textflip`
+*Description:* `Flip given text.`  
+*Usage:* `textflip <text>`
+
 ## Setting/cycling game and avatar
 ### `game`
 *Description:* `Set your game. If multiple are given, it will cycle through them.` **The game won't show for yourself but other people can see it.** `The bot sets the game status on startup as well if you set it up once.`  
@@ -272,9 +276,29 @@ Example:
 *Description:* `Encrypt the spoiler and provides a link to decode it using ROT13. Basically spoiler tagging a message.`  
 *Usage:* `spoiler <title> | <some spoiler>`
 
+### `time`
+*Description:* `Get local time.`  
+*Usage:* `time`
+
+### `todo`
+*Description:* `Todo list. Set timers as well and get notified if you have a webhook setup from the keyword notifier section.`  
+*Usage:* `todo` to view your list `todo add <txt>` to add an item `todo add <txt> | <time>` to set a timer for the item. See `help todo` for more in-depth info on how the todo list works.
+
+### `translate`
+*Description:* `Translate given text to the specified language. The original language will be assumed automatically.`  
+*Usage:* `translate <language> <text>`
+
 ### `uni`
 *Description:* `Convert the emoji to unicode emoji if possible.`  
 *Usage:* `uni <emoji>`
+
+### `ud`
+*Description:* `Urban dictionary search of given text.`  
+*Usage:* `ud <txt>`
+
+### `youtube`
+*Description:* `Search youtube for given txt.`  
+*Usage:* `youtube <txt>`
 
 ## Mod commands
 
@@ -285,6 +309,14 @@ Example:
 ### `kick`
 *Description:* `Kick a user if you have the permission to do so. You can tag them or use their user id.`  
 *Usage:* `kick <user>`
+
+### `lockdown`
+*Description:* `Lock channel. Prevents anyone from sending messages in the channel.`  
+*Usage:* `lockdown`
+
+### `unlock`
+*Description:* `Unlock a locked channel.`  
+*Usage:* `unlock`
 
 ### `mute`
 *Description:* `Mute a user if you have the permission to do so. You can tag them or use their user id.`  
