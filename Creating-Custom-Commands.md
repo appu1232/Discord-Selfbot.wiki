@@ -9,6 +9,8 @@
 - ``>add`` - Brings up a menu that you can navigate to add custom commands.
 - ``>remove`` - Brings up a menu that you can navigate to remove custom commands.
 
+Custom commands can be made to have one response or multiple responses. Multiple responses for the same command is especially useful if you want to neatly organize similar custom commands so everything is grouped. Additionally, you can randomly get one of the responses by calling the main command.
+
 ## Ways to view your custom commands
 
 - ``>customcmds`` - small view, just shows the command and response names.
@@ -28,7 +30,7 @@
 
 ## Deprecated method of adding custom commands:
 
-## Simple custom commands/responses
+### Simple custom commands/responses
 
 - ``>add <command> <response>`` - Now, if you do ``.<command>`` you will receive ``<response>``.
 - ``>remove <command>``
@@ -38,7 +40,7 @@ Example: ``>add nervous http://i.imgur.com/K9gMjWo.gifv`` Then, doing ``.nervous
 
 **Custom commands/responses with multiple words:**  If anything you are adding/removing is more than one word, **you must put each part in quotes**. Example: ``>add "copypasta" "I identify as an attack helicopter."``
 
-## Adding custom commands with multiple responses
+### Adding custom commands with multiple responses
 
 Especially useful if you want to neatly organize similar custom commands so everything is grouped. Additionally, you can randomly get one of the responses by calling the main command.
 
