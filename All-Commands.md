@@ -181,6 +181,10 @@ A MAL search result:
 
 ![img](http://i.imgur.com/NmqmzdM.png)
 
+### `mal next`
+*Description:* `See when the next episode of the specified anime airs.`  
+*Usage:* `mal next <tags>`
+
 ## Server commands
 
 ### `server`
