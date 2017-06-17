@@ -28,7 +28,7 @@ Custom commands can be made to have one response or multiple responses. Multiple
 
 
 
-## Deprecated method of adding custom commands:
+## Alternative method of adding custom commands (deprecated):
 
 ### Simple custom commands/responses
 
