@@ -269,7 +269,7 @@ Example:
 *Usage:* `online`
 
 ### `togglemystats`
-*Description:*  `Enable disable your selfbot from being counted in the global selfbot count (pings a server occasionally to update the count when enabled). You are under no security risks when this is enabled, it's just there as a stat measurement. However, feel free to disable it.`  
+*Description:*  `Enable/disable your selfbot from being counted in the global selfbot count (pings a server occasionally to update the count when enabled). You are under no security risks when this is enabled, it's just there as a stat measurement. However, feel free to disable it.`  
 *Usage:* `togglemystats`
 
 ### `nick`
