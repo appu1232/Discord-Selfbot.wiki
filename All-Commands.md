@@ -62,6 +62,14 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Description:* `Flip given text.`  
 *Usage:* `textflip <text>`
 
+### `ud`
+*Description:* `Urban dictionary search of given text.`  
+*Usage:* `ud <txt>`
+
+### `xkcd`
+*Description:* `Get latest xkcd comic or input search terms to find a specific one`  
+*Usage:* `xkcd` or `ud <txt>`
+
 ## Setting/cycling game and avatar
 ### `game`
 *Description:* `Set your game. If multiple are given, it will cycle through them.` **The game won't show for yourself but other people can see it.** `The bot sets the game status on startup as well if you set it up once.`  
@@ -285,7 +293,7 @@ Example:
 *Usage:* `time`
 
 ### `todo`
-*Description:* `Todo list. Set timers as well and get notified if you have a webhook setup from the keyword notifier section.`  
+*Description:* `Todo list. Set timers as well and get notified if you have a webhook setup from the keyword notifier section. Also possible to set timers to repeat and send a message to a channel when the timer runs out.`  
 *Usage:* `todo` to view your list `todo add <txt>` to add an item `todo add <txt> | <time>` to set a timer for the item. See `help todo` for more in-depth info on how the todo list works.
 
 ### `translate`
@@ -296,13 +304,34 @@ Example:
 *Description:* `Convert the emoji to unicode emoji if possible.`  
 *Usage:* `uni <emoji>`
 
-### `ud`
-*Description:* `Urban dictionary search of given text.`  
-*Usage:* `ud <txt>`
-
 ### `youtube`
 *Description:* `Search youtube for given txt.`  
 *Usage:* `youtube <txt>`
+
+## Custom cog manager
+
+If you don't know what a cog is, don't worry. Just move along down to the next section weeee~~
+However, if you are interested and know what you are doing, [go here](https://github.com/LyricLy/Selfbot-Cogs/wiki/Adding-a-cog-to-the-server) to see how you can develop your own and make it show up on the list.
+
+`cog list`
+*Description:* `See list of available custom cogs for download.`  
+*Usage:* `cog list`
+
+`cog install`
+*Description:* `Install a cog.`  
+*Usage:* `cog install`
+
+`cog uninstall`
+*Description:* `Uninstall a cog.`  
+*Usage:* `cog uninstall`
+
+`cog update`
+*Description:* `Update a cog.`  
+*Usage:* `cog update`
+
+`cog view`
+*Description:* `View information about a cog.`  
+*Usage:* `cog view`
 
 ## Mod commands
 
