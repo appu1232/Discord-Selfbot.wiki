@@ -264,14 +264,6 @@ Example:
 *Description:*  `See a bigger version avatar of yourself or a specified user.`  
 *Usage:* `info avi` or `info avi <user>`
 
-### `online`
-*Description:*  `See how many people are using the selfbot right now. This requires that togglemystats to be enabled.`  
-*Usage:* `online`
-
-### `togglemystats`
-*Description:*  `Enable/disable your selfbot from being counted in the global selfbot count (pings a server occasionally to update the count when enabled). You are under no security risks when this is enabled, it's just there as a stat measurement. However, feel free to disable it.`  
-*Usage:* `togglemystats`
-
 ### `nick`
 *Description:*  `Change your nickname on a server. Leave empty to remove nick.`  
 *Usage:* `nick <text>` or just `nick` to remove nickname.
