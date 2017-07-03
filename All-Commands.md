@@ -394,6 +394,8 @@ A logged message:
 *Description:*  `Python interpreter. Similiar to RoboDanny's ?debug command. Does both exec and eval statements.`  
 *Usage:* `py <code>`
 
+The following environment variables are provided: `bot, ctx, message, server, channel, author`. The last three are shortcuts for attributes of `message`, meaning that `author` is a `Member` of the current server (as opposed to the more limited `User` object found by `bot.me`)
+
 ### `py save`
 *Description:* `Saves the last py <code> snipet you ran.`  
 *Usage:* `py save <filename>`
