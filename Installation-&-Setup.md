@@ -35,6 +35,7 @@
 - **Windows:** Double click run.bat to start the bot. If you get a "permission denied" message, try running as administrator (and make sure git is installed to the admin account). An anti-virus may warn you when you try to run it but let it pass. If everything in the config is setup properly you should login fine. If you have a weak internet connection, the bot could take several minutes to log in. If it refuses to recognize that Git is installed or gets stuck on checking requirements for too long, **try running as administrator.**
 - **Mac/Linux:** You should be able to double click run_linuxmac.sh to start the bot on Mac. **If that doesn't work** (error with "task is pending"), navigate to the bot's folder in terminal/shell and run: ``bash run_linuxmac.sh``
   + If the bash script isn't working for you, try ``sudo -H pip install -r requirements.txt`` (only need to do it the first time) and then try running the bash script again.
+  + Mac users: you may need to install XCode. In terminal, type `xcode-select --install`
 - When it shows "logged in as" you are good to go. [Screenshot.](https://i.imgur.com/qpSFuaM.png)
 - **Optional:** Set the bot to run when you start up your computer so you don't have to remember to run it. [Instructions for Windows.](https://www.computerhope.com/issues/ch000322.htm)
 
