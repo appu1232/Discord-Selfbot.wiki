@@ -34,6 +34,10 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Description:* `Let the 8ball show you your future.`  
 *Usage:* `8ball <text>`
 
+### `animate`
+*Description:* `Animate text set in files in the anims folder. Do >help animate for more details on how to set it up.`  
+*Usage:* `animate <animation>`
+
 ### `ascii`
 *Description:* `Send text as ascii art.`  
 *Usage:* `ascii <text>`
@@ -62,9 +66,17 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Description:* `Flip given text.`  
 *Usage:* `textflip <text>`
 
+### `selfdestruct`
+*Description:* `Countdown `<n>` seconds with a little animation before deleting the previous message. Very stupid, very unnecessary, and it abuses the rate-limit...but it's pretty funny to see people's reactions. :P`  
+*Usage:* `selfdestruct <n>`
+
 ### `ud`
 *Description:* `Urban dictionary search of given text.`  
 *Usage:* `ud <txt>`
+
+### `vowelreplace`
+*Description:* `Replaces all vowels in a word with a letter`  
+*Usage:* `vowelreplace <replace> <msg>`
 
 ### `xkcd`
 *Description:* `Get latest xkcd comic or input search terms to find a specific one`  
@@ -220,6 +232,18 @@ Example:
 *Description:* `Set your default status when you are not online Discord but the bot is still on. All options: idle, dnd, offline. Default is idle.`  
 *Usage:* `afk <status>`
 
+### `botprefix`
+*Description:* `Set the bot prefix (the identifier).`  
+*Usage:* `botprefix <text>`
+
+### `cmdprefix`
+*Description:* `Set the command prefix. Requires a restart.`  
+*Usage:* `cmdprefix <text>`
+
+### `customcmdprefix`
+*Description:* `Set the custom command prefix.`  
+*Usage:* `customcmdprefix <text>`
+
 ### `calc`
 *Description:* `Simple calculator.`  
 *Usage:* `calc <eval>` Ex: `calc 44 * (45-15)`
@@ -228,9 +252,17 @@ Example:
 *Description:* `Randomly chooses one of the given options.`  
 *Usage:* `choose <Option 1> | <Option 2> | ...`
 
+### `clearconsole`
+*Description:* `Clears the console of any errors or other messages.`  
+*Usage:* `clearconsole`
+
 ### `d`
-*Description:* `Remove the last message or last n messages you sent (along with this one). Or, use it to countdown with a little animation before deleting the message. Very stupid, very unnecessary, and it abuses the rate-limit...but it's pretty funny to see people's reactions. :P`  
-*Usage:* `d` deletes the last message, `d <n>` deletes the last n messages, `d !<n>` deletes the last message with a countdown animation.
+*Description:* `Remove the last message or last n messages you sent (along with this one).`  
+*Usage:* `d` deletes the last message, `d <n>` deletes the last n messages
+
+### `date`
+*Description:* `Show current date.`  
+*Usage:* `date`
 
 ### `embed`
 *Description:* `Make an embed out of the message. You can customize all attributes of the embed.`  
@@ -240,9 +272,17 @@ Example:
 
 Pro tip: Save custom embeds by adding the entire command as a custom command. Ex: `>add "customembed" ">embed title=hello world | description=this is a test | color=3AB35E"`
 
+### `editembed`
+*Description:* `Edit an embed you sent. Useful if an embed is outdated and you want edit it but don't want to delete it and resend as a new message.`  
+*Usage:* `editembed <msg_id>`
+
 ### `emoji`
 *Description:* `Gets the image url for the specified emoji (checks across all your servers, not just the current one).`  
 *Usage:* `emoji <emoji>` or `emoji s` to get the id and server where the emoji is from.
+
+### `hastebin`
+*Description:* `Post given text to hastebin.`  
+*Usage:* `hastebin <txt>`
 
 ### `l2g`
 *Description:* `Gives a https://googleitfor.me link with the specified tags for when you want to be a smartass.`  
@@ -264,9 +304,17 @@ Example:
 *Description:*  `See a bigger version avatar of yourself or a specified user.`  
 *Usage:* `info avi` or `info avi <user>`
 
+### `messagedump`
+*Description:*  `Saves `<n>` messages to a file under the messagedump folder.`  
+*Usage:* `messagedump <n> <filename>`
+
 ### `nick`
 *Description:*  `Change your nickname on a server. Leave empty to remove nick.`  
 *Usage:* `nick <text>` or just `nick` to remove nickname.
+
+### `now`
+*Description:*  `Show current time and date.`  
+*Usage:* `now`
 
 ### `ping`
 *Description:* `Responds with ``pong`` and also gives the response time.`  
@@ -280,6 +328,10 @@ Example:
 *Description:* `Quotes a message sent in the server (if it wasn't too long ago) with the given words and quotes that. Also works with message id. Deleted messages can be quoted.`  
 *Usage:* `quote <words>` or `quote <message_id>`
 
+### `roles`
+*Description:* `Checks the roles of a user`  
+*Usage:* `roles <user>`
+
 ### `sauce`
 *Description:* `Get the source of the specified image/gif/whatever. Very detailed and powerful source finder thanks to sauce.nao. It even tells you the timestamp for images from shows or links to original source + author for fanart and such.`  
 *Usage:* `sauce <link>`
@@ -291,6 +343,14 @@ Example:
 ### `time`
 *Description:* `Get local time.`  
 *Usage:* `time`
+
+### `timezone`
+*Description:* `Set preferred timezone. Use `>timezonelist` for full list of timezones`  
+*Usage:* `timezone <location>`
+
+### `timezonelist`
+*Description:* `List of all available timezones. Find yours and enter in in for the timezone command.`  
+*Usage:* `timezonelist`
 
 ### `todo`
 *Description:* `Todo list. Set timers as well and get notified if you have a webhook setup from the keyword notifier section. Also possible to set timers to repeat and send a message to a channel when the timer runs out.`  
@@ -304,14 +364,17 @@ Example:
 *Description:* `Convert the emoji to unicode emoji if possible.`  
 *Usage:* `uni <emoji>`
 
+### `whoisplaying`
+*Description:* `Lists all users (across all servers you are in) that have their playing status as the given text.`  
+*Usage:* `whoisplaying <txt>`
+
 ### `youtube`
 *Description:* `Search youtube for given txt.`  
 *Usage:* `youtube <txt>`
 
 ## Custom cog manager
 
-If you don't know what a cog is, don't worry. Just move along down to the next section weeee~~
-However, if you are interested and know what you are doing, [go here](https://github.com/LyricLy/Selfbot-Cogs/wiki/Adding-a-cog-to-the-server) to see how you can develop your own and make it show up on the list.
+This section allows you to install various add-ons that are available for the bot. [Full list of add-ons.](https://github.com/LyricLy/Selfbot-Cogs/wiki/Adding-a-cog-to-the-server) For more information as well as instructions to create your own add-on, [go here.](https://github.com/appu1232/Discord-Selfbot/wiki/Other-Add-ons)
 
 `cog list`
 *Description:* `See list of available custom cogs for download.`  
