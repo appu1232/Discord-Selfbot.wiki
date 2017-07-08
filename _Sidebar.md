@@ -1,3 +1,5 @@
+**Wiki pages**
+
 - [**Home**](https://github.com/appu1232/Discord-Selfbot/wiki)
 
 - [**Installation and Setup**](https://github.com/appu1232/Discord-Selfbot/wiki/Installation-&-Setup)
