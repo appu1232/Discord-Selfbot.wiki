@@ -12,4 +12,4 @@
 
 - [**Google API Setup for Image Search Command**](https://github.com/appu1232/Discord-Selfbot/wiki/Google-API-Setup-for-Image-Search-Command)
 
-- [**Installation on the cloud with Heroku**](https://github.com/appu1232/Discord-Selfbot/wiki/Installing-on-the-cloud-with-Heroku)
+- [**Other Add-ons**](https://github.com/appu1232/Discord-Selfbot/wiki/Other-Add-ons)
