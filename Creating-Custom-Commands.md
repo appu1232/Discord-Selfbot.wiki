@@ -4,7 +4,7 @@
 
 **Note:** This assumes that you have `>` set as your cmd_prefix and `.` set as your customcmd prefix. If you have changed your prefixes in the config, use those accordingly.
 
-## Adding and remove custom commands/responses
+## Adding and removing custom commands/responses
 
 - ``>add`` - Brings up a menu that you can navigate to add custom commands.
 - ``>remove`` - Brings up a menu that you can navigate to remove custom commands.
