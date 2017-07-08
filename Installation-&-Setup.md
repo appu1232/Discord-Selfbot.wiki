@@ -14,6 +14,8 @@
 
 ## Starting the bot
 
+- Download the bot from [the main page](https://github.com/appu1232/Discord-Selfbot) ([here's where you download](http://i.imgur.com/T3zLK5a.png)) and unzip the folder. Alternatively, you can just download either `run.bat` (windows) or `run_linuxmac.sh` (mac/linux), put the file in an empty folder, then run to download all files.
+
 - **Windows:** Double click run.bat to start the bot. If you get a "permission denied" message, try running as administrator (and make sure git is installed to the admin account). If it refuses to recognize that Git is installed or gets stuck on checking requirements for too long, **try running as administrator.**
 
 - **Mac/Linux:** You should be able to double click run_linuxmac.sh to start the bot on Mac. **If that doesn't work** (error with "task is pending"), navigate to the bot's folder in terminal/shell and run: ``bash run_linuxmac.sh``
