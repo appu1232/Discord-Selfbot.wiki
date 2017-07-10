@@ -201,6 +201,14 @@ A MAL search result:
 
 ![img](http://i.imgur.com/NmqmzdM.png)
 
+### `mal char`
+*Description:* `Searches MyAnimeList for specified manga or light novel entry.`  
+*Usage:* `mal manga <tags>` or `mal manga [link] <tags>` to only get a link to the manga/LN rather than a full info embed.
+
+### `mal va`
+*Description:* `Searches MyAnimeList for specified voice actor.`  
+*Usage:* `mal va <tags>` or `mal va [more] <tags>` for a bit more info (will require more time and power).
+
 ### `mal next`
 *Description:* `See when the next episode of the specified anime airs.`  
 *Usage:* `mal next <tags>`
