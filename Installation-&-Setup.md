@@ -35,7 +35,7 @@ The respective scripts will ask you when you start the bot if you want to update
 
 ## Optional Setup (Google Image Search)
 
-This is the ``optional_config.json`` file in the ``settings`` folder. These are additional parts that are not required to get the bot running but do provide some nice features.
+This is the ``optional_config.json`` file in the ``settings`` folder. These are additional parts that are not required to get the bot running but do provide some nice features and modifications.
 
 ```json
 {
@@ -44,4 +44,4 @@ This is the ``optional_config.json`` file in the ``settings`` folder. These are 
 }
 ```
 
-- ``google_api_key`` and ``custom_search_engine`` need to be obtained from Google. See the [Google API](https://github.com/appu1232/Discord-Selfbot/wiki/Google-API-Setup-for-Image-Search-Command) section for instructions. This allows for image search with the ``>i`` command as well as smarter ``>mal`` search.
+- ``google_api_key`` and ``custom_search_engine`` need to be obtained from Google. See the [Google API](https://github.com/appu1232/Discord-Selfbot/wiki/Google-API-Setup-for-Image-Search-Command) section for instructions. This allows for image search with the ``>i`` command.
