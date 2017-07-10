@@ -46,4 +46,4 @@ This is the ``optional_config.json`` file in the ``settings`` folder. These are 
 
 - ``google_api_key`` and ``custom_search_engine`` need to be obtained from Google. See the [Google API](https://github.com/appu1232/Discord-Selfbot/wiki/Google-API-Setup-for-Image-Search-Command) section for instructions. This allows for image search with the ``>i`` command.
 
-No need to worry about the other fields right now, they can be added/modified from within the bot.
+No need to worry about the other fields right now, they can be added/modified from within the bot and don't restrict any commands.
