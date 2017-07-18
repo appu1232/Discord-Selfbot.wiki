@@ -296,6 +296,10 @@ Pro tip: Save custom embeds by adding the entire command as a custom command. Ex
 *Description:* `Gives a https://googleitfor.me link with the specified tags for when you want to be a smartass.`  
 *Usage:* `l2g <tags>`
 
+### `getcolor`
+*Description:* `Get color for the given hex.`  
+*Usage:* `getcolor <hex>`
+
 ### `gist`
 *Description:* `Posts the given text or file to Gist.`  
 *Usage:* `gist <text>` or `gist file <path_to_file>`
