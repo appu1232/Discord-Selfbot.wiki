@@ -24,6 +24,8 @@
 
 - Paste your token when prompted. A few more setup options will be prompted. Once the setup is over, the bot should start up. If you have a weak internet connection, the bot could take several minutes to log in. **When it shows "logged in as {username}" you are all set!** [Screenshot.](https://i.imgur.com/qpSFuaM.png)
 
+**Note:** Running as administrator/with sudo should only be necessary for the first run. When all requirements are installed, this won't be necessary anymore. It is strongly encouraged to run the bot normally now.
+
 **Optional:** Set the bot to run when you start up your computer so you don't have to remember to run it. [Instructions for Windows.](https://www.computerhope.com/issues/ch000322.htm)
 
 
