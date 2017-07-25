@@ -4,7 +4,7 @@ Follow these steps to obtain them:
 
 1. Visit the [Google API Console](https://console.developers.google.com/). Once you are in the Console, create a new project.
 2. Go to ``Library`` and search ``Custom Search API``. **Click it and enable it.**
-3. Go to ``Credentials`` and click ``create credentials`` and choose ``API Key`` (no need to restrict the key). The value under "Key" is your api key. Paste this into the optional_config.json under ``google_api_key``.
+3. Go to ``Credentials`` and click ``create credentials`` and choose ``API Key`` (no need to restrict the key). The value under "Key" is your api key. Paste this into the `optional_config.json` in the `settings` folder under ``google_api_key``.
 4. Go [here](https://cse.google.com/cse/all) and click ``Add`` and then ``Create`` (if asked to specify a site, just do www.google.com)
 5. On the home page of the Custom Search webpage, click on the newly created search engine and change the ``Sites to Search`` option to ``Search the entire web but emphasize included sites``.
 6. Make sure the ``Image search`` option is enabled and make sure to click the ``Update`` button at the bottom when you are done with the changes!
