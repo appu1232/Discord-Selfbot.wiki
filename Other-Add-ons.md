@@ -13,4 +13,4 @@ Currently, the bot supports several add-ons that can be downloaded already with 
 
 **Creating add-ons and adding it to the cogs list**
 
-- This will require python experience as well as some experience with discord.py at the minimum. If you know what you are doing, create the cog and ensure that it works without any problems with the bot. Then, add it to the cogs list by following [these instructions.](https://github.com/LyricLy/Selfbot-Cogs/wiki/Adding-a-cog-to-the-server) This will allow anyone that uses this bot to seemlessly download and install your cog view the `>cogs` command as shown above.
+- This will require python experience as well as some experience with discord.py at the minimum. If you know what you are doing, create the cog and ensure that it works without any problems with the bot. Then, add it to the cogs list by following [these instructions.](https://github.com/LyricLy/Selfbot-Cogs/wiki/Adding-a-cog-to-the-server) This will allow anyone that uses this bot to seemlessly download and install your cog via the `>cogs` command as shown above.
