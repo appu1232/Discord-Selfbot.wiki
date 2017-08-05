@@ -58,6 +58,10 @@ Run any command by typing whatever cmd_prefix you have set followed by the comma
 *Description:* `Send each letter in this message as regional indicator emojis.`  
 *Usage:* `regional <text>`
 
+### `replacements`
+*Description:* `Set text you want to automatically replace with something else.`  
+*Usage:* `replacements` to access the menu for setting/deleting replacements.
+
 ### `space`
 *Description:* `Put a space between each letter in the message. Optionally, specify how many spaces to put between each letter.`  
 *Usage:* `space <text>` or `space <n> <text>` to put `<n>` spaces between each letter.
@@ -235,6 +239,14 @@ Example:
 *Description:* `Lists all the custom emojis for the current server.`  
 *Usage:* `server emojis`
 
+### `channel`
+*Description:* `Get info about channel.`  
+*Usage:* `channel` or `channel <channel>`
+
+### `inviteinfo`
+*Description:* `Get info about invites.`  
+*Usage:* `inviteinfo` or `inviteinfo <invite>`
+
 ## Utility
 ### `afk`
 *Description:* `Set your default status when you are not online Discord but the bot is still on. All options: idle, dnd, offline. Default is idle.`  
@@ -260,10 +272,6 @@ Example:
 *Description:* `Randomly chooses one of the given options.`  
 *Usage:* `choose <Option 1> | <Option 2> | ...`
 
-### `clearconsole`
-*Description:* `Clears the console of any errors or other messages.`  
-*Usage:* `clearconsole`
-
 ### `d`
 *Description:* `Remove the last message or last n messages you sent (along with this one).`  
 *Usage:* `d` deletes the last message, `d <n>` deletes the last n messages
@@ -280,13 +288,17 @@ Example:
 
 Pro tip: Save custom embeds by adding the entire command as a custom command. Ex: `>add "customembed" ">embed title=hello world | description=this is a test | color=3AB35E"`
 
-### `editembed`
+### `editembed` (somewhat broken, fix pending)
 *Description:* `Edit an embed you sent. Useful if an embed is outdated and you want edit it but don't want to delete it and resend as a new message.`  
 *Usage:* `editembed <msg_id>`
 
 ### `emoji`
 *Description:* `Gets the image url for the specified emoji (checks across all your servers, not just the current one).`  
 *Usage:* `emoji <emoji>` or `emoji s` to get the id and server where the emoji is from.
+
+### `fc`
+*Description:* `List friend codes for various platforms.`  
+*Usage:* `fc` to list all friend codes. `help fc` for more info on how to set up your friend code data.
 
 ### `hastebin`
 *Description:* `Post given text to hastebin.`  
@@ -511,3 +523,21 @@ Enter code into the reply by typing code within one pair of \` like this: \`prin
 ### `reload`
 *Description:* `Reload all cogs`  
 *Usage:* `reload`
+
+## I Know What I'm Doing
+
+### `cogs`
+*Description:* `List all installed cogs.`  
+*Usage:* `cogs`
+
+### `clearconsole`
+*Description:* `Clears the console of any errors or other messages.`  
+*Usage:* `clearconsole`
+
+### `redirect`
+*Description:* `Redirect STDOUT and STDERR (command line outputs) to a channel`  
+*Usage:* `redirect`
+
+### `unredirect`
+*Description:* `Redirect STDOUT and STDERR back to command line`  
+*Usage:* `unredirect`
