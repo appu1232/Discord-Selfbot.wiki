@@ -8,7 +8,7 @@ First, make a backup for if something goes wrong. If you need to run the selfbot
 
 3. Now use `cd` to enter the directory of where you stored the selfbot
 
-4. In the selfbot folder create a file just called Procfile and inside of it enter this: `worker: python loopself.py `https://i.imgur.com/agkHPix.png
+4. In the selfbot folder **delete** the `.gitignore` file and then create a file just called Procfile. Inside of it enter this: `worker: python loopself.py `https://i.imgur.com/agkHPix.png
 
 5. Then also in the selfbot folder create a txt document called `runtime.txt` and paste inside of it enter this: python-3.5.2 https://i.imgur.com/YLupKom.png
 
