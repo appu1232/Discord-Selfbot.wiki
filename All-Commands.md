@@ -356,6 +356,10 @@ Example:
 *Description:* `Checks the roles of a user`  
 *Usage:* `roles <user>`
 
+### `rpoll`
+*Description:* `Reaction based poll.`  
+*Usage:* `rpoll <question> | <answer> | <answer>` or `rpoll <question> | <answer> | <answer> | time=<number_of_seconds>` to specify for how long the poll should run.
+
 ### `sauce`
 *Description:* `Get the source of the specified image/gif/whatever. Very detailed and powerful source finder thanks to sauce.nao. It even tells you the timestamp for images from shows or links to original source + author for fanart and such.`  
 *Usage:* `sauce <link>`
