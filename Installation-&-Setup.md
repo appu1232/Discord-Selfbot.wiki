@@ -12,6 +12,8 @@
 - On Discord, do ``Ctrl`` + ``Shift`` + ``i`` on Windows or ``Cmd`` + ``Option`` + ``i`` on Mac in that order.
 - [Go here to get your token.](https://imgur.com/h3g9uf6) Don't give this out to anyone! You'll need this token soon.
 
+**Note:** If you change your password or enable/disable two-factor authentication, **your token will change.** If this happens, and you've already set up the bot, you'll need to change the token by editing the `config.json` file under `settings`.
+
 ## Starting the bot
 
 - Download the bot from [the main page](https://github.com/appu1232/Discord-Selfbot) ([here's where you download](http://i.imgur.com/T3zLK5a.png)) and unzip the folder. Alternatively, you can just download either `run.bat` (windows) or `run_linuxmac.sh` (mac/linux), put the file in an empty folder, then run to download all files.
