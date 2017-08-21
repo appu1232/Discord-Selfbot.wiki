@@ -14,23 +14,21 @@ First, make a backup for if something goes wrong. If you need to run the selfbot
 
 6. Now check your selfbot is up to date by running the batch file and checking, after this remember to close your selfbot
 
-7. To make sure no one can get your token through Heroku, go to the last line of `appuselfbot.py` and change it to look like this: https://i.imgur.com/DC6c06h.png
+7. Then go to your app settings on Heroku and click on Reveal Config Vars and in the first field, type `TOKEN` and in the second field, paste your Discord token: https://i.imgur.com/fckTzG8.png
 
-8. Then go to your app settings on Heroku and click on Reveal Config Vars and in the first field, type `TOKEN` and in the second field, paste your Discord token: https://i.imgur.com/fckTzG8.png
+8. Then open cmd (Win + R 'cmd' (without the quotes)) then type `heroku login`
 
-9. Then open cmd (Win + R 'cmd' (without the quotes)) then type `heroku login`
+9. After logging in type `git init` but make sure you are still in the folder where the selfbot files are
 
-10. After logging in type `git init` but make sure you are still in the folder where the selfbot files are
+10. Next enter this command `heroku git:remote -a 'INSERTNAMEOFAPPHERE'` (without the quotes) then press enter
 
-11. Next enter this command `heroku git:remote -a 'INSERTNAMEOFAPPHERE'` (without the quotes) then press enter
+11. Now to get the code to heroku you do as follows `git add .`
 
-12. Now to get the code to heroku you do as follows `git add .`
+12. Type `git commit -am "initial commit"` and press enter
 
-13. Type `git commit -am "initial commit"` and press enter
+13. Then to push the code you enter `git push heroku master`
 
-14. Then to push the code you enter `git push heroku master`
-
-15. Then finally, to start the bot you do `heroku ps:scale worker=1`
+14. Then finally, to start the bot you do `heroku ps:scale worker=1`
 
 Extras: *to restart worker you do heroku ps:restart worker and to view logs go to More in the top right hand corner 
 and click on View logs: https://i.imgur.com/NGRAkpO.png and to turn it off you can do `heroku ps:scale worker=0`
