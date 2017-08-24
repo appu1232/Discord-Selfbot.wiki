@@ -6,6 +6,7 @@
   + Some people have experienced issues with Python 3.6. Avoid if possible.
 - [Git.](https://git-scm.com/downloads)
   + When installing, [**make sure this is selected**](https://imgur.com/ZXEpGtH) on Windows.
+  + Leave everything else as is.
 
 ## Grab your token from Discord
 
