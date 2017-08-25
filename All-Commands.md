@@ -288,7 +288,7 @@ Example:
 
 Pro tip: Save custom embeds by adding the entire command as a custom command. Ex: `>add "customembed" ">embed title=hello world | description=this is a test | color=3AB35E"`
 
-### `editembed` (somewhat broken, fix pending)
+### `editembed`
 *Description:* `Edit an embed you sent. Useful if an embed is outdated and you want edit it but don't want to delete it and resend as a new message.`  
 *Usage:* `editembed <msg_id>`
 
