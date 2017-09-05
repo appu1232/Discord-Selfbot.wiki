@@ -349,7 +349,7 @@ Example:
 *Usage:* `poll <title> = <Option 1> | <Option 2> | ...`
 
 ### `quote`
-*Description:* `Quotes a message sent in the server (if it wasn't too long ago) with the given words and quotes that. Also works with message id. Deleted messages can be quoted.`  
+*Description:* `Quotes a message sent in the server (if it wasn't too long ago) with the given words and quotes that. Also works with message id.`  
 *Usage:* `quote <words>` or `quote <message_id>`
 
 ### `roles`
