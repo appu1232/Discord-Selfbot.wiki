@@ -304,6 +304,14 @@ Pro tip: Save custom embeds by adding the entire command as a custom command. Ex
 *Description:* `Post given text to hastebin.`  
 *Usage:* `hastebin <txt>`
 
+### `link shorten`
+*Description:* `Shorten a url.`  
+*Usage:* `link shorten <url>`
+
+### `link lengthen`
+*Description:* `Lengthen a shortened url.`  
+*Usage:* `link lengthen <url>`
+
 ### `l2g`
 *Description:* `Gives a https://googleitfor.me link with the specified tags for when you want to be a smartass.`  
 *Usage:* `l2g <tags>`
