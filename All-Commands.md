@@ -547,7 +547,7 @@ Enter code into the reply by typing code within one pair of \` like this: \`prin
 *Usage:* `clearconsole`
 
 ### `clearcmdcount`
-*Description: `Clear command count records (used to display most used cmd in stats cmd).`  
+*Description:* `Clear command count records (used to display most used cmd in stats cmd).`  
 *Usage:* `clearcmdcount`
 
 ### `redirect`
