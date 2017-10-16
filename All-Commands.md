@@ -546,6 +546,10 @@ Enter code into the reply by typing code within one pair of \` like this: \`prin
 *Description:* `Clears the console of any errors or other messages.`  
 *Usage:* `clearconsole`
 
+### `clearcmdcount`
+*Description: `Clear command count records (used to display most used cmd in stats cmd).`  
+*Usage:* `clearcmdcount`
+
 ### `redirect`
 *Description:* `Redirect STDOUT and STDERR (command line outputs) to a channel`  
 *Usage:* `redirect`
