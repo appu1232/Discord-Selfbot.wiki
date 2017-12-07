@@ -13,6 +13,7 @@ First, make a backup for if something goes wrong. If you need to run the selfbot
 5. Then also in the selfbot folder create a txt document called `runtime.txt` and paste inside of it enter this: python-3.5.2 https://i.imgur.com/YLupKom.png
 
 6. Now check your selfbot is up to date by running the batch file and checking, after this remember to close your selfbot
+    * Make sure to completely start the selfbot, including completing the setup wizard if necessary, before continuing.
 
 7. Then go to your app settings on Heroku and click on Reveal Config Vars and in the first field, type `TOKEN` and in the second field, paste your Discord token: https://i.imgur.com/fckTzG8.png
 
