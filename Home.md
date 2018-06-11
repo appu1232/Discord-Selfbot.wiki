@@ -1,9 +1,5 @@
 # Welcome to the Discord-Selfbot wiki!
 
-If you have questions/problems that are not addressed in this wiki, please come join the dedicated server on Discord: **https://discord.gg/TBQE72k**
-
-Feel free to ask away, we don't bite!
-
 ## Overview
 
 - [**Installation & Setup**](https://github.com/appu1232/Discord-Selfbot/wiki/Installation-&-Setup)
