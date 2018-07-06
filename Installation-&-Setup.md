@@ -1,7 +1,7 @@
 **Heroku users:** [use this install guide](https://github.com/appu1232/Discord-Selfbot/wiki/Installing-on-the-cloud-with-Heroku)
 ## Required software to run the bot
 
-- [Python 3.5.3 +](https://www.python.org/downloads/release/python-365/) (scroll to the bottom).
+- [Python 3.5.3 +](https://www.python.org/downloads/release/python-365/) (scroll to the bottom). **Python 3.7 is not supported.**
   + When installing, [**make sure to select "Add to PATH"**](https://i.imgur.com/KXgMcOK.png) on Windows.
 - [Git.](https://git-scm.com/downloads)
   + When installing, [**make sure this is selected**](https://imgur.com/ZXEpGtH) on Windows.
