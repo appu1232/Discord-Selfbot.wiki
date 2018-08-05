@@ -10,7 +10,9 @@
 ## Grab your token from Discord
 
 - On Discord, do ``Ctrl`` + ``Shift`` + ``i`` on Windows or ``Cmd`` + ``Option`` + ``i`` on Mac in that order.
-- [Go here to get your token.](https://imgur.com/h3g9uf6) Don't give this out to anyone! You'll need this token soon.
+- Go into the Network tab, and wait for some requests to show up. If there are none, create one by typing in any channel.
+- Find a request that has an authorization key in the request headers. [Screenshot of network tab.](https://i.imgur.com/RH4Xj3z.png) Grab the value given for authorization. This is your token.
+-  Don't give this out to anyone! You'll need this token soon.
 
 **Note:** If you change your password or enable/disable two-factor authentication, **your token will change.** If this happens, and you've already set up the bot, you'll need to change the token by editing the `config.json` file under `settings`.
 
